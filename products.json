@@ -1,0 +1,14 @@
+[
+  {
+    "name": "Glow Serum",
+    "type": "skincare",
+    "price": 2500,
+    "brand": "The Vault"
+  },
+  {
+    "name": "Matte Lipstick",
+    "type": "makeup",
+    "price": 1200,
+    "brand": "Cosmeticholic"
+  }
+]
